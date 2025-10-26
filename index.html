@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shopify-Style Product Page - Improved</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+ 
+  <header>
+    <div class="navbar-left">
+      <div class="nav-logo" style="display: flex; align-items: center;">
+        <img src="assets/icons/logo.png" alt="logo" style="height:64px;width:64px" class="logo" />
+        <div style="display:flex;margin-left:10px;">
+          <p style="color:#b71172;font-size:23px;font-weight:bold;">Global</p>
+          <p style="color:#0510a8;font-size:25px;font-weight:bold;">Trend</p>
+        </div>
+      </div>
+    </div>
+    <h1>Shopify-Style Product Page</h1>
+    <div class="navbar-right">
+      <img src="assets/icons/cart.png" alt="Cart" class="cart-icon" />
+    </div>
+  </header>
+  <main class="productdisplay" aria-label="Product display section">
+    <div class="productdisplay-left">
+      <div class="productdisplay-img">
+        <img id="mainImage" src="assets/images/1.webp" alt="Women Fit and Flare Elegant Dress" class="productdisplay-main-img" />
+      </div>
+      <div class="thumbnails-container" aria-label="Product image thumbnails">
+        <button class="thumb-btn left" aria-label="Scroll thumbnails left">&#8249;</button>
+        <div class="thumb-scroll" id="thumbnailScroll">
+          <div class="thumbnails" id="thumbnailContainer">
+            <img src="assets/images/1.webp" alt="Dress image 1" tabindex="0" class="active" />
+            <img src="assets/images/2.webp" alt="Dress image 2" tabindex="0" />
+            <img src="assets/images/3.webp" alt="Dress image 3" tabindex="0" />
+            <img src="assets/images/4.webp" alt="Dress image 4" tabindex="0" />
+            <img src="assets/images/5.webp" alt="Dress image 5" tabindex="0" />
+            <img src="assets/images/2.webp" alt="Dress image 2" tabindex="0" />
+            <img src="assets/images/3.webp" alt="Dress image 3" tabindex="0" />
+            <img src="assets/images/4.webp" alt="Dress image 4" tabindex="0" />
+            <img src="assets/images/5.webp" alt="Dress image 5" tabindex="0" />
+            
+            
+          </div>
+        </div>
+        <button class="thumb-btn right" aria-label="Scroll thumbnails right">&#8250;</button>
+      </div>
+    </div>
+
+    <div class="productdisplay-right">
+      <h1 id="productTitle">Women Fit and Flare Elegant Dress</h1>
+      <div class="productdisplay-right-prices" aria-label="Product price information">
+        <div id="oldPrice" class="productdisplay-right-price-old">₹700.50</div>
+        <div id="newPrice" class="productdisplay-right-price-new">₹500.00</div>
+      </div>
+
+      <div class="variant-section">
+        <p><strong>Color:</strong></p>
+        <div class="color-swatches" role="list" aria-label="Color options">
+          <button class="color red selected" aria-label="Red color" role="listitem" tabindex="0"></button>
+          <button class="color green" aria-label="Green color" role="listitem" tabindex="0"></button>
+          <button class="color blue" aria-label="Blue color" role="listitem" tabindex="0"></button>
+        </div>
+      </div>
+
+      <div class="productdisplay-right-size">
+        <h2>Select Size</h2>
+        <div class="productdisplay-right-sizes" role="list" aria-label="Size options">
+          <div tabindex="0" class="selected" role="listitem">S</div>
+          <div tabindex="0" role="listitem">M</div>
+          <div tabindex="0" role="listitem">L</div>
+          <div tabindex="0" role="listitem">XL</div>
+          <div tabindex="0" role="listitem">XXL</div>
+        </div>
+      </div>
+
+      <div class="productdisplay-right-buttons">
+        <button class="size-chart" aria-haspopup="dialog" aria-controls="sizeModal" id="sizeChartBtn">Size Chart</button>
+        <button id="compareColorsBtn" aria-haspopup="dialog" aria-controls="compareModal">Compare Colors</button>
+        <button class="addtocart-btn" id="addToCartBtn">ADD TO CART</button>
+      </div>
+
+      <p class="productdisplay-right-desc" id="productDescription">
+        This elegant women’s dress offers a flattering fit and flare style, ideal for semi-formal and casual events.
+      </p>
+
+      <p class="productdisplay-right-category"><span>Category:</span> Women, Dress, Casual</p>
+      <p class="productdisplay-right-category"><span>Tags:</span> Elegant, Trendy</p>
+    </div>
+  </main>
+
+  <div id="sizeModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="sizeModalTitle" tabindex="-1">
+    <div class="modal-content">
+      <span class="close" role="button" aria-label="Close size chart modal" tabindex="0">&times;</span>
+      <h3 id="sizeModalTitle">Size Chart</h3>
+      <table>
+        <thead>
+          <tr><th>Size</th><th>Chest</th><th>Length</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>S</td><td>36"</td><td>27"</td></tr>
+          <tr><td>M</td><td>38"</td><td>28"</td></tr>
+          <tr><td>L</td><td>40"</td><td>29"</td></tr>
+          <tr><td>XL</td><td>42"</td><td>30"</td></tr>
+          <tr><td>XXL</td><td>44"</td><td>31"</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div id="compareModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="compareModalTitle" tabindex="-1">
+    <div class="modal-content">
+      <span class="close" role="button" aria-label="Close compare colors modal" tabindex="0">&times;</span>
+      <h3 id="compareModalTitle">Compare Colors</h3>
+      <div class="compare-swatches" role="list" aria-label="Colors to compare">
+        <button class="color red" aria-pressed="false" tabindex="0" role="listitem"></button>
+        <button class="color green" aria-pressed="false" tabindex="0" role="listitem"></button>
+        <button class="color blue" aria-pressed="false" tabindex="0" role="listitem"></button>
+      </div>
+      <p>Select 2 or more colors to compare visually.</p>
+    </div>
+  </div>
+
+  <section class="tabs" role="region" aria-label="Additional product information">
+    <div class="tab-buttons" role="tablist">
+      <button class="tab-btn active" role="tab" aria-selected="true" aria-controls="desc" id="tabDescBtn">Description</button>
+      <button class="tab-btn" role="tab" aria-selected="false" aria-controls="info" id="tabInfoBtn">Product Info</button>
+      <button class="tab-btn" role="tab" aria-selected="false" aria-controls="shipping" id="tabShippingBtn">Shipping Details</button>
+    </div>
+    <div id="desc" class="tab-content active" role="tabpanel" aria-labelledby="tabDescBtn">
+      This fit and flare dress combines elegance and comfort, making it a perfect choice for casual and semi-formal occasions.
+    </div>
+    <div id="info" class="tab-content" role="tabpanel" aria-labelledby="tabInfoBtn">
+      Fabric: 100% premium cotton blend. Machine washable and wrinkle resistant.
+    </div>
+    <div id="shipping" class="tab-content" role="tabpanel" aria-labelledby="tabShippingBtn">
+      Ships within 3–5 business days worldwide with hassle-free returns.
+    </div>
+  </section>
+
+  <section class="pair-well-with" aria-label="Pair well with products">
+    <h2>Pair Well With</h2>
+    <div class="pw-carousel" id="pairWellCarousel"></div>
+  </section>
+
+
+  <section class="product-bundle" aria-label="Product bundle suggestion">
+    <h2>Buy These Together</h2>
+    <div class="bundle-items" id="bundleItems"></div>
+    <div class="bundle-total" id="bundleTotal">Total Price: ₹0.00</div>
+    <button class="add-bundle-btn" id="addBundleToCartBtn">Add Bundle to Cart</button>
+  </section>
+
+  <section class="related-products" aria-label="Related products">
+    <h1>Related Products</h1>
+    <div class="related-grid" id="relatedProductsGrid"></div>
+  </section>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
